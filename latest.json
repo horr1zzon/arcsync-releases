@@ -1,5 +1,5 @@
 {
-  "version": "2.2.3",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/ArcSync-Setup_v2.2.3.exe",
-  "notes": "Что нового в 2.2.3:\n- Заставка при запуске идёт дольше, около 5 секунд, и показывает проверку обновлений.\n- В конце заставки - «Готово! Удачных рейдов!»."
+  "version": "2.2.4",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/ArcSync-Setup_v2.2.4.exe",
+  "notes": ""
 }
