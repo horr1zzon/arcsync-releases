@@ -2,7 +2,7 @@
 
 Оверлей-таймер для совместного старта рейдов в Arc Raiders.
 
-**Скачать последнюю версию:** [releases/ArcSync-Setup_v2.2.1.exe](releases/ArcSync-Setup_v2.2.1.exe)
+**Скачать последнюю версию:** [releases/ArcSync-Setup_v2.2.2.exe](releases/ArcSync-Setup_v2.2.2.exe)
 
 Установленная программа сама проверяет обновления при запуске (файл `latest.json`) и предлагает обновиться.
 

@@ -1,5 +1,5 @@
 {
-  "version": "2.2.1",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/ArcSync-Setup_v2.2.1.exe",
-  "notes": "Что нового в 2.2.1:\n- Проверка обновлений при запуске: программа сама предложит обновиться, скачает и поставит новую версию с сохранением настроек.\n- Кнопка «Проверить» / «Обновить» на вкладке «Общие».\n- Новый логотип, обновлённый оверлей, обучение, языки RU/EN, заставка."
+  "version": "2.2.2",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/ArcSync-Setup_v2.2.2.exe",
+  "notes": "Что нового в 2.2.2:\n- Тестовое обновление: в конце заставки теперь «Готово! Удачных рейдов!»."
 }
