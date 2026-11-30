@@ -1,1 +1,9 @@
-# arcsync-releases
+# Arc Sync | by horr1zzon - релизы
+
+Оверлей-таймер для совместного старта рейдов в Arc Raiders.
+
+**Скачать последнюю версию:** [releases/ArcSync-Setup_v2.2.1.exe](releases/ArcSync-Setup_v2.2.1.exe)
+
+Установленная программа сама проверяет обновления при запуске (файл `latest.json`) и предлагает обновиться.
+
+Неофициальная фанатская программа, не связана с Embark Studios.
