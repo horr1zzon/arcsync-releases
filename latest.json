@@ -1,6 +1,6 @@
 {
-  "version": "2.5.0",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.0.exe",
+  "version": "2.5.1",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.1.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Arc Sync теперь Lockstep! Аккаунты через Steam или Discord, друзья и профили, видно, кто в игре и кто с тобой в одном рейде. Новый дизайн, вложения в обратной связи, немецкий язык."
+  "notes": "Аватарки видны в поиске и в профилях всех игроков. Статусы друзей на панели поверх игры обновляются быстрее. Код рейда читается, даже когда над ним значок метки или микрофона."
 }
