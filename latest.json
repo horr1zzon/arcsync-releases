@@ -1,6 +1,6 @@
 {
-  "version": "2.5.6",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.6.exe",
+  "version": "2.5.7",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.7.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "В панели друзей поверх игры сверху показан ваш ник и ваш статус: в рейде, в Сперанце или в сети."
+  "notes": "Внешний вид: разделы «Таймер» и «Друзья», настройка панели друзей, «Мои стили» (до 10 своих оформлений), окно для вставки кода стиля. Из списка шрифтов убраны шрифты-значки, список листается колесиком."
 }
