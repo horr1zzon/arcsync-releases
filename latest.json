@@ -1,6 +1,6 @@
 {
-  "version": "2.5.3",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.3.exe",
+  "version": "2.5.4",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.4.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "«Играет с тобой» теперь работает на экранах 1080p и меньше: программа путала буквы g и q в коде рейда."
+  "notes": "Рейд определяется быстрее: экран проверяется дважды в секунду. В статусах друзей в игре больше нет лишнего «в сети»."
 }
