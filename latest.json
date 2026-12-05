@@ -1,6 +1,6 @@
 {
-  "version": "2.5.8",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.8.exe",
+  "version": "2.5.9",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.9.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Внешний вид: раскрывающиеся разделы «Оверлей таймера», «Оверлей друзей» и «Список друзей». Хранилище в Сперанце больше не принимается за рейд. Подсказки в полях ввода не мерцают."
+  "notes": "Свой цвет фона окна «Друзья» теперь сохраняет фирменную фактуру фона."
 }
