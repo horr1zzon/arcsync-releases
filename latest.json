@@ -1,6 +1,6 @@
 {
-  "version": "2.5.1",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.1.exe",
+  "version": "2.5.2",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.2.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Аватарки видны в поиске и в профилях всех игроков. Статусы друзей на панели поверх игры обновляются быстрее. Код рейда читается, даже когда над ним значок метки или микрофона."
+  "notes": "Статус «в рейде» и «играет с тобой» больше не залипает после выхода в Сперанцу. Проверка обновлений сразу видит новую версию."
 }
