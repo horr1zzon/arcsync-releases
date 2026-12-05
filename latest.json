@@ -1,6 +1,6 @@
 {
-  "version": "2.5.7",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.7.exe",
+  "version": "2.5.8",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.8.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Внешний вид: разделы «Таймер» и «Друзья», настройка панели друзей, «Мои стили» (до 10 своих оформлений), окно для вставки кода стиля. Из списка шрифтов убраны шрифты-значки, список листается колесиком."
+  "notes": "Внешний вид: раскрывающиеся разделы «Оверлей таймера», «Оверлей друзей» и «Список друзей». Хранилище в Сперанце больше не принимается за рейд. Подсказки в полях ввода не мерцают."
 }
