@@ -1,6 +1,6 @@
 {
-  "version": "2.5.5",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.5.exe",
+  "version": "2.5.6",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.6.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Панель друзей поверх игры обновляется каждую секунду: кто в рейде, кто в Сперанце и сколько минут - почти сразу."
+  "notes": "В панели друзей поверх игры сверху показан ваш ник и ваш статус: в рейде, в Сперанце или в сети."
 }
