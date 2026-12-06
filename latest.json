@@ -1,6 +1,6 @@
 {
-  "version": "2.5.13",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.13.exe",
+  "version": "2.6.0",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.6.0.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Оверлей друзей: рамка «В твоём рейде» сверху — друзья из твоего рейда попадают в нее с анимацией. Если друга нокнули — строка становится красной, бежит кардиограмма; после подъема — снова золото."
+  "notes": "Оверлей друзей: рамка «В твоём рейде» сверху, золотая строка для друзей из твоего рейда. Если друга нокнули — строка краснеет и бежит кардиограмма, после подъёма — снова золото."
 }
