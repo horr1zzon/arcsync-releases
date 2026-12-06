@@ -2,7 +2,7 @@
 
 Lockstep (раньше - Arc Sync) - оверлей-таймер для совместного старта рейдов в Arc Raiders, с аккаунтами и друзьями.
 
-**Скачать последнюю версию:** [releases/Lockstep-Setup_v2.5.10.exe](releases/Lockstep-Setup_v2.5.10.exe)
+**Скачать последнюю версию:** [releases/Lockstep-Setup_v2.5.11.exe](releases/Lockstep-Setup_v2.5.11.exe)
 
 Установленная программа сама проверяет обновления при запуске (файл `latest.json`) и обновляется сама.
 
