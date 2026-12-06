@@ -1,6 +1,6 @@
 {
-  "version": "2.6.4",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.4.exe",
+  "version": "2.6.6",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.6.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Кнопка списка друзей на оверлее таймера (рядом с шестерёнкой) и версия программы у названия. Тема «Тёмная/Светлая» больше не меняет оверлеи. Код стиля переносится между разделами по общим параметрам. Своё меню правой кнопки в полях ввода."
+  "notes": "Здоровье и броня друзей из твоего рейда — полоски под ником с анимацией урона и лечения. Отдельные сочетания клавиш, чтобы скрывать таймер и друзей по отдельности."
 }
