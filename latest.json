@@ -1,6 +1,6 @@
 {
-  "version": "2.5.12",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.12.exe",
+  "version": "2.5.13",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.13.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Сперанца и рейд определяются точнее: таймер рейда, кнопка «Играть», хранилище, мелкий логотип на 1080p. Поиск матча больше не считается рейдом. Новый статус «на учебном полигоне»."
+  "notes": "Оверлей друзей: рамка «В твоём рейде» сверху — друзья из твоего рейда попадают в нее с анимацией. Если друга нокнули — строка становится красной, бежит кардиограмма; после подъема — снова золото."
 }
