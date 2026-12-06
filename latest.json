@@ -1,6 +1,6 @@
 {
-  "version": "2.6.7",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.7.exe",
+  "version": "2.6.8",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.8.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Нок, здоровье и броня распознаются по кадру самой игры — окна поверх игры больше не мешают. Здоровье и броня друзей из твоего рейда под ником, с анимацией урона и лечения."
+  "notes": "Здоровье, броня и нок распознаются при любом разрешении игры (в том числе 4:3). Броня читается и во время лечения или смены щита. Полоски друга не пропадают, когда он открывает карту или инвентарь."
 }
