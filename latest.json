@@ -1,6 +1,6 @@
 {
-  "version": "2.6.1",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.1.exe",
+  "version": "2.6.2",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.2.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Размер и видимость оверлея больше не сбрасываются кнопками «Применить» и «Сохранить» в настройках."
+  "notes": "Нок друга теперь держится до подъёма: анимация не обрывается, если открыть карту, мигание полосы на паузе или код рейда на миг не распознался."
 }
