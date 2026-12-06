@@ -1,6 +1,6 @@
 {
-  "version": "2.6.0",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.0.exe",
+  "version": "2.6.1",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.1.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Оверлей друзей: рамка «В твоём рейде» сверху, золотая строка для друзей из твоего рейда. Если друга нокнули — строка краснеет и бежит кардиограмма, после подъёма — снова золото."
+  "notes": "Размер и видимость оверлея больше не сбрасываются кнопками «Применить» и «Сохранить» в настройках."
 }
