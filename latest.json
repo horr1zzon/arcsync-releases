@@ -1,6 +1,6 @@
 {
-  "version": "2.5.9",
-  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.9.exe",
+  "version": "2.5.10",
+  "url": "https://raw.githubusercontent.com/horr1zzon/arcsync-releases/main/releases/Lockstep-Setup_v2.5.10.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Свой цвет фона окна «Друзья» теперь сохраняет фирменную фактуру фона."
+  "notes": "Новый блок «Активность» в профиле: в рейде, в Сперанце или в игре, минуты в рейде крупно."
 }
