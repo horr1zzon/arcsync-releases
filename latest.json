@@ -1,6 +1,6 @@
 {
-  "version": "2.6.2",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.2.exe",
+  "version": "2.6.3",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.3.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Нок друга теперь держится до подъёма: анимация не обрывается, если открыть карту, мигание полосы на паузе или код рейда на миг не распознался."
+  "notes": "Нок и код рейда распознаются, даже если поверх стоит оверлей Lockstep. Код стиля применяется во всех разделах «Внешнего вида». Цвет рамки таймера работает и на откреплённом оверлее."
 }
