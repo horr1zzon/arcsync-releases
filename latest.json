@@ -1,6 +1,6 @@
 {
-  "version": "2.6.11",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.11.exe",
+  "version": "2.6.12",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.12.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "В окне блокировки указан срок блокировки. Кнопка «Написать в поддержку»."
+  "notes": "На кнопке друзей у таймера отображается число заявок в друзья, о новой заявке приходит уведомление Windows. Окно блокировки появляется сразу."
 }
