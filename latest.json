@@ -1,6 +1,6 @@
 {
-  "version": "2.6.12",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.12.exe",
+  "version": "2.6.13",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.13.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "На кнопке друзей у таймера отображается число заявок в друзья, о новой заявке приходит уведомление Windows. Окно блокировки появляется сразу."
+  "notes": "Появились значки в профиле и у ника в списке друзей. Первый значок - «Бета-тестер» для участников тестирования."
 }
