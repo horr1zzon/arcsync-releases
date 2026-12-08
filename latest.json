@@ -1,6 +1,6 @@
 {
-  "version": "2.7.1",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.1.exe",
+  "version": "2.7.2",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.2.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Группы: смайлики и реакции, вход по коду, «Пригласить в группу» без созданной группы."
+  "notes": "Обратный отсчёт на оверлее, общий для группы. Горячие клавиши в настройках разбиты по блокам."
 }
