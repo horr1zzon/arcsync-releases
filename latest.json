@@ -1,6 +1,6 @@
 {
-  "version": "2.7.2",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.2.exe",
+  "version": "2.7.3",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.3.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Обратный отсчёт на оверлее, общий для группы. Горячие клавиши в настройках разбиты по блокам."
+  "notes": "Переключение между таймером и обратным отсчётом теперь с анимацией."
 }
