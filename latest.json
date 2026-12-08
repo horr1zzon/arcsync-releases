@@ -2,5 +2,5 @@
   "version": "2.6.13",
   "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.13.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Появились значки в профиле и у ника в списке друзей. Первый значок - «Бета-тестер» для участников тестирования."
+  "notes": "Появились значки в профиле и у ника в списке друзей. Когда выходит новая версия, программа сообщает об этом уведомлением Windows вне рейда."
 }
