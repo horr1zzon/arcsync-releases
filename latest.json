@@ -1,6 +1,6 @@
 {
-  "version": "2.6.13",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.6.13.exe",
+  "version": "2.7.0",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.0.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Появились значки в профиле и у ника в списке друзей. Когда выходит новая версия, программа сообщает об этом уведомлением Windows вне рейда."
+  "notes": "Группы: чат, участники, готовность, приглашения и вход по коду. О новой версии программа сообщает уведомлением Windows вне рейда."
 }
