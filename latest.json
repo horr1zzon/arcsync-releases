@@ -2,5 +2,6 @@
   "version": "2.7.9",
   "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.9.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Время в рейде больше не сбрасывается, если код рейда на время пропал с экрана."
+  "notes": "Время в рейде больше не сбрасывается, если код рейда на время пропал с экрана.",
+  "sha256": "15bfd110e3a82eb7107f742ef31234ff78424c167013eb4bf8d411282908ba6e"
 }
