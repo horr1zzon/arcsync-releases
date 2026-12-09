@@ -1,6 +1,6 @@
 {
-  "version": "2.7.7",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.7.exe",
+  "version": "2.7.8",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.8.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Кнопки + и − у отсчёта срабатывают сразу. Секунды отсчёта можно ввести вручную. Сообщения в окне группы больше не прячутся за чатом."
+  "notes": "Новые смайлики: больше 200 штук по вкладкам, в сообщениях и реакциях. Статус «в игре» больше не включается без запущенной игры."
 }
