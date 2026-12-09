@@ -1,6 +1,6 @@
 {
-  "version": "2.7.5",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.5.exe",
+  "version": "2.7.6",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.6.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Во «Внешнем виде» появился раздел «Обратный отсчёт». Обновления скачиваются с сайта lockstep.cadentastudio.com. Меньше запросов к серверу."
+  "notes": "Чат с друзьями. Приглашения в группу из окна группы, со списком друзей и поиском. Приглашение действует 5 минут, в рейде приходит в чат."
 }
