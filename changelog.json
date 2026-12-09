@@ -1,5 +1,126 @@
 [
  {
+  "v": "2.7.9",
+  "d": "2026-12-09",
+  "ru": {
+   "f": [
+    "Время в рейде сбрасывалось на ноль, если код рейда пропадал с экрана (открыта карта или инвентарь) или программу перезапускали посреди рейда. Такой рейд ещё и засчитывался в статистику дважды."
+   ]
+  },
+  "en": {
+   "f": [
+    "Raid time reset to zero when the raid code disappeared from the screen (map or inventory open) or the app was restarted mid-raid. Such a raid was also counted twice in the stats."
+   ]
+  },
+  "de": {
+   "f": [
+    "Die Raidzeit wurde auf null gesetzt, wenn der Raidcode vom Bildschirm verschwand (Karte oder Inventar offen) oder die App mitten im Raid neu gestartet wurde. Ein solcher Raid wurde außerdem doppelt gezählt."
+   ]
+  }
+ },
+ {
+  "v": "2.7.8",
+  "d": "2026-12-09",
+  "ru": {
+   "n": [
+    "Новые смайлики: больше 200 штук, по вкладкам «Часто», «Лица», «Жесты», «Игра», «Сердца и праздник», «Символы». Во вкладке «Часто» те, что вы выбираете чаще всего.",
+    "Смайлики в сообщениях и реакциях выглядят одинаково у всех, на Windows 10 и 11."
+   ],
+   "f": [
+    "Статус «в игре» мог включиться без запущенной игры."
+   ]
+  },
+  "en": {
+   "n": [
+    "New emoji: more than 200, sorted into tabs Frequent, Faces, Gestures, Game, Hearts and party, Symbols. The Frequent tab shows the ones you pick most.",
+    "Emoji in messages and reactions look the same for everyone, on Windows 10 and 11."
+   ],
+   "f": [
+    "The \"in game\" status could turn on without the game running."
+   ]
+  },
+  "de": {
+   "n": [
+    "Neue Emojis: mehr als 200, in den Tabs Häufig, Gesichter, Gesten, Spiel, Herzen und Feier, Symbole. Unter Häufig stehen die, die du am meisten wählst.",
+    "Emojis in Nachrichten und Reaktionen sehen bei allen gleich aus, unter Windows 10 und 11."
+   ],
+   "f": [
+    "Der Status „im Spiel“ konnte sich ohne laufendes Spiel einschalten."
+   ]
+  }
+ },
+ {
+  "v": "2.7.7",
+  "d": "2026-12-09",
+  "ru": {
+   "n": [
+    "Секунды отсчёта в группе можно ввести вручную: нажмите на число."
+   ],
+   "f": [
+    "Кнопки + и − у отсчёта срабатывали с задержкой при быстрых нажатиях.",
+    "Сообщение «Приглашение отправлено» пряталось за чатом."
+   ]
+  },
+  "en": {
+   "n": [
+    "You can type the countdown seconds in a group: click the number."
+   ],
+   "f": [
+    "The + and − countdown buttons lagged when pressed quickly.",
+    "The \"Invite sent\" message was hidden behind the chat."
+   ]
+  },
+  "de": {
+   "n": [
+    "Die Countdown-Sekunden in der Gruppe lassen sich eintippen: auf die Zahl klicken."
+   ],
+   "f": [
+    "Die Tasten + und − beim Countdown reagierten bei schnellem Drücken verzögert.",
+    "Die Meldung „Einladung gesendet“ war hinter dem Chat versteckt."
+   ]
+  }
+ },
+ {
+  "v": "2.7.6",
+  "d": "2026-12-09",
+  "ru": {
+   "n": [
+    "Чат с друзьями. Кнопка у ника в списке друзей или «Написать сообщение» в меню друга. История хранится неделю.",
+    "Новые сообщения видно по метке у ника и красной точке на оверлее.",
+    "Звать в группу можно прямо из окна группы, со списком друзей и поиском. Приглашение можно отменить.",
+    "Приглашение действует 5 минут. Тем, кто в рейде, оно не вылезает поверх игры, а приходит в чат.",
+    "Если закрыть программу, будучи в группе, вы из неё выйдете. Перед этим программа спросит.",
+    "Кто не в сети больше 20 минут, выходит из группы. Лидерство переходит другому.",
+    "Когда выходит новая версия, программа показывает окно справа внизу (не в рейде), на оверлее строка «Доступна» с номером версии, в трее значок с точкой и пункт «Обновить».",
+    "Новые кнопки в окнах группы, чата и друзей."
+   ]
+  },
+  "en": {
+   "n": [
+    "Chat with friends. Button next to the nick in the friends list or \"Send a message\" in the friend menu. History is kept for a week.",
+    "New messages show as a badge next to the nick and a red dot on the overlay.",
+    "Invite to a group right from the group window, with a friends list and search. Invites can be cancelled.",
+    "An invite lasts 5 minutes. Friends in a raid get it in the chat instead of a popup over the game.",
+    "Closing the app while in a group makes you leave it. The app asks first.",
+    "Anyone offline for more than 20 minutes leaves the group. Leadership passes to someone else.",
+    "When a new version is out, the app shows a window in the bottom right (not during a raid), the overlay says \"Available\", and the tray icon gets a dot and an \"Update\" item.",
+    "New buttons in the group, chat and friends windows."
+   ]
+  },
+  "de": {
+   "n": [
+    "Chat mit Freunden. Taste neben dem Nick in der Freundesliste oder „Nachricht schreiben“ im Freundesmenü. Der Verlauf bleibt eine Woche.",
+    "Neue Nachrichten erkennt man an einem Zähler am Nick und einem roten Punkt im Overlay.",
+    "In eine Gruppe einladen geht direkt im Gruppenfenster, mit Freundesliste und Suche. Einladungen lassen sich zurückziehen.",
+    "Eine Einladung gilt 5 Minuten. Wer im Raid ist, bekommt sie im Chat statt als Fenster über dem Spiel.",
+    "Wer die App in einer Gruppe schließt, verlässt die Gruppe. Die App fragt vorher.",
+    "Wer länger als 20 Minuten offline ist, verlässt die Gruppe. Die Leitung geht an jemand anderen.",
+    "Wenn eine neue Version erscheint, zeigt die App unten rechts ein Fenster (nicht im Raid), im Overlay steht „Verfügbar“, das Tray-Symbol bekommt einen Punkt und den Punkt „Aktualisieren“.",
+    "Neue Tasten in den Fenstern Gruppe, Chat und Freunde."
+   ]
+  }
+ },
+ {
   "v": "2.7.5",
   "d": "2026-12-09",
   "ru": {
