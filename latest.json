@@ -1,7 +1,7 @@
 {
-  "version": "2.7.9",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.9.exe",
+  "version": "2.8.0",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.8.0.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Время в рейде больше не сбрасывается, если код рейда на время пропал с экрана.",
-  "sha256": "15bfd110e3a82eb7107f742ef31234ff78424c167013eb4bf8d411282908ba6e"
+  "notes": "Чат открывается двойным щелчком по другу. Панель смайликов не закрывается после выбора. Новый значок «Пчёлка».",
+  "sha256": "16371a9e4563acee38b77e86ce29b2212bb3539b1c85ee9bfe0bb5599d44616f"
 }
