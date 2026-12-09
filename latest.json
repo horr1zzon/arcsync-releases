@@ -1,6 +1,6 @@
 {
-  "version": "2.7.3",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.3.exe",
+  "version": "2.7.5",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.7.5.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Переключение между таймером и обратным отсчётом теперь с анимацией."
+  "notes": "Во «Внешнем виде» появился раздел «Обратный отсчёт». Обновления скачиваются с сайта lockstep.cadentastudio.com. Меньше запросов к серверу."
 }

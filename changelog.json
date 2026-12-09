@@ -1,0 +1,184 @@
+[
+ {
+  "v": "2.7.5",
+  "d": "2026-12-09",
+  "ru": {
+   "n": [
+    "Во «Внешнем виде» появился раздел «Обратный отсчёт»: шрифт, размер и цвета отсчёта настраиваются отдельно. Что не настроено, берётся у таймера.",
+    "Обновления скачиваются с сайта lockstep.cadentastudio.com.",
+    "Меньше запросов к серверу, когда в группе ничего не происходит."
+   ]
+  },
+  "en": {
+   "n": [
+    "Appearance has a new Countdown section: font, size and colors of the countdown are set separately. Anything not set is taken from the timer.",
+    "Updates are downloaded from lockstep.cadentastudio.com.",
+    "Fewer requests to the server when nothing is happening in the group."
+   ]
+  },
+  "de": {
+   "n": [
+    "Im Aussehen gibt es den neuen Bereich Countdown: Schrift, Größe und Farben werden getrennt eingestellt. Was nicht eingestellt ist, kommt vom Timer.",
+    "Updates werden von lockstep.cadentastudio.com heruntergeladen.",
+    "Weniger Anfragen an den Server, wenn in der Gruppe nichts passiert."
+   ]
+  }
+ },
+ {
+  "v": "2.7.3",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Переключение между таймером и обратным отсчётом с анимацией."
+   ]
+  },
+  "en": {
+   "n": [
+    "Switching between the timer and the countdown is now animated."
+   ]
+  },
+  "de": {
+   "n": [
+    "Der Wechsel zwischen Timer und Countdown ist jetzt animiert."
+   ]
+  }
+ },
+ {
+  "v": "2.7.2",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Обратный отсчёт на оверлее: Ctrl+Alt+C - переключить, Ctrl+Alt+X - старт и стоп.",
+    "В группе отсчёт запускает лидер, у всех участников он идёт одновременно.",
+    "Горячие клавиши в настройках разбиты по блокам."
+   ]
+  },
+  "en": {
+   "n": [
+    "Countdown on the overlay: Ctrl+Alt+C to switch, Ctrl+Alt+X to start and stop.",
+    "In a group the leader starts the countdown and it runs for everyone at the same time.",
+    "Hotkeys in the settings are grouped into sections."
+   ]
+  },
+  "de": {
+   "n": [
+    "Countdown im Overlay: Strg+Alt+C zum Umschalten, Strg+Alt+X zum Starten und Stoppen.",
+    "In einer Gruppe startet der Leiter den Countdown, er läuft bei allen gleichzeitig.",
+    "Tastenkürzel in den Einstellungen sind in Bereiche gegliedert."
+   ]
+  }
+ },
+ {
+  "v": "2.7.1",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Смайлики и быстрые реакции в чате группы.",
+    "Вход в группу по коду."
+   ],
+   "f": [
+    "Реакции на сообщения не были видны другим участникам."
+   ]
+  },
+  "en": {
+   "n": [
+    "Emoji and quick reactions in the group chat.",
+    "Joining a group by code."
+   ],
+   "f": [
+    "Reactions to messages were not visible to other members."
+   ]
+  },
+  "de": {
+   "n": [
+    "Emojis und schnelle Reaktionen im Gruppenchat.",
+    "Gruppenbeitritt per Code."
+   ],
+   "f": [
+    "Reaktionen auf Nachrichten waren für andere Mitglieder nicht sichtbar."
+   ]
+  }
+ },
+ {
+  "v": "2.7.0",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Группы: чат, список участников, отметка «Готов» и проверка готовности.",
+    "Лидер может передать лидерство или исключить участника.",
+    "О новой версии программа сообщает уведомлением, когда вы не в рейде."
+   ]
+  },
+  "en": {
+   "n": [
+    "Groups: chat, member list, ready marks and ready check.",
+    "The leader can pass leadership or remove a member.",
+    "The app tells you about a new version with a notification when you are not in a raid."
+   ]
+  },
+  "de": {
+   "n": [
+    "Gruppen: Chat, Mitgliederliste, Bereit-Markierung und Bereitschaftsprüfung.",
+    "Der Leiter kann die Leitung abgeben oder ein Mitglied entfernen.",
+    "Über eine neue Version informiert das Programm per Benachrichtigung, wenn du nicht im Raid bist."
+   ]
+  }
+ },
+ {
+  "v": "2.6.13",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Значки у ника в списке друзей и в профиле. Первый - «Бета-тестер»."
+   ]
+  },
+  "en": {
+   "n": [
+    "Badges next to the nickname in the friends list and in the profile. The first one is Beta tester."
+   ]
+  },
+  "de": {
+   "n": [
+    "Abzeichen neben dem Namen in der Freundesliste und im Profil. Das erste ist Betatester."
+   ]
+  }
+ },
+ {
+  "v": "2.6.12",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Число заявок в друзья на кнопке друзей у таймера и уведомление о новой заявке."
+   ]
+  },
+  "en": {
+   "n": [
+    "The number of friend requests on the friends button and a notification about a new request."
+   ]
+  },
+  "de": {
+   "n": [
+    "Anzahl der Freundschaftsanfragen auf der Freunde-Taste und eine Benachrichtigung bei neuen Anfragen."
+   ]
+  }
+ },
+ {
+  "v": "2.6.10",
+  "d": "2026-12-07",
+  "ru": {
+   "f": [
+    "При повторном скрытии таймера панель друзей возвращается на прежнее место."
+   ]
+  },
+  "en": {
+   "f": [
+    "When the timer is hidden again, the friends panel returns to where it was."
+   ]
+  },
+  "de": {
+   "f": [
+    "Wird der Timer erneut ausgeblendet, kehrt das Freunde-Panel an seinen Platz zurück."
+   ]
+  }
+ }
+]
