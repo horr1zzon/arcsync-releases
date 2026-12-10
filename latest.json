@@ -1,7 +1,7 @@
 {
-  "version": "2.8.0",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.8.0.exe",
+  "version": "2.8.1",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.8.1.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Чат открывается двойным щелчком по другу. Панель смайликов не закрывается после выбора. Новый значок «Пчёлка».",
-  "sha256": "16371a9e4563acee38b77e86ce29b2212bb3539b1c85ee9bfe0bb5599d44616f"
+  "notes": "Сообщения групп и ошибки переведены на английский и немецкий. Перед установкой обновление проверяется. Неотправленное сообщение в чате остаётся в поле.",
+  "sha256": "48ea13cafa40eecc3798a5c20d91e8c3fb746ab192b3dd8b74e1afdab4951230"
 }
