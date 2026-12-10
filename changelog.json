@@ -1,5 +1,101 @@
 [
  {
+  "v": "2.8.2",
+  "d": "2026-12-10",
+  "ru": {
+   "n": [
+    "Поиск игроков открывается прямо в окне друзей, без отдельного окна."
+   ],
+   "f": [
+    "После удаления через Windows программа могла остаться открытой."
+   ]
+  },
+  "en": {
+   "n": [
+    "Player search opens right in the friends window, no separate window."
+   ],
+   "f": [
+    "After uninstalling through Windows the app could stay open."
+   ]
+  },
+  "de": {
+   "n": [
+    "Die Spielersuche öffnet sich direkt im Freundesfenster, ohne eigenes Fenster."
+   ],
+   "f": [
+    "Nach der Deinstallation über Windows konnte die App geöffnet bleiben."
+   ]
+  }
+ },
+ {
+  "v": "2.8.1",
+  "d": "2026-12-10",
+  "ru": {
+   "n": [
+    "Сообщения группы, уведомления и ошибки сервера теперь на английском и немецком.",
+    "Перед установкой обновление проверяется: повреждённый файл не запустится."
+   ],
+   "f": [
+    "Приглашение в группу закрывалось само через несколько секунд.",
+    "Если сообщение в чате не отправилось, текст больше не пропадает.",
+    "Программа могла предложить уже убранную версию, если вышла ещё более новая."
+   ]
+  },
+  "en": {
+   "n": [
+    "Group messages, notifications and server errors are now in English and German.",
+    "Updates are checked before installing: a damaged file won't run."
+   ],
+   "f": [
+    "A group invite closed by itself after a few seconds.",
+    "If a chat message fails to send, its text is no longer lost.",
+    "The app could offer an older version that was already removed when a newer one was out."
+   ]
+  },
+  "de": {
+   "n": [
+    "Gruppennachrichten, Benachrichtigungen und Serverfehler gibt es jetzt auf Englisch und Deutsch.",
+    "Updates werden vor der Installation geprüft: Eine beschädigte Datei startet nicht."
+   ],
+   "f": [
+    "Eine Gruppeneinladung schloss sich nach wenigen Sekunden von selbst.",
+    "Wenn eine Chatnachricht nicht gesendet wird, geht ihr Text nicht mehr verloren.",
+    "Die App konnte eine bereits entfernte Version anbieten, obwohl eine neuere erschienen war."
+   ]
+  }
+ },
+ {
+  "v": "2.8.0",
+  "d": "2026-12-10",
+  "ru": {
+   "n": [
+    "Новый значок «Пчёлка».",
+    "Чат с другом открывается двойным щелчком по его строке в списке."
+   ],
+   "f": [
+    "Панель смайликов закрывалась после выбора смайлика."
+   ]
+  },
+  "en": {
+   "n": [
+    "New \"Bee\" badge.",
+    "Double-click a friend in the list to open the chat."
+   ],
+   "f": [
+    "The emoji panel closed after picking an emoji."
+   ]
+  },
+  "de": {
+   "n": [
+    "Neues Abzeichen „Biene“.",
+    "Doppelklick auf einen Freund in der Liste öffnet den Chat."
+   ],
+   "f": [
+    "Das Emoji-Fenster schloss sich nach der Auswahl eines Emojis."
+   ]
+  }
+ },
+ {
   "v": "2.7.9",
   "d": "2026-12-09",
   "ru": {
