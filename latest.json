@@ -1,7 +1,7 @@
 {
-  "version": "2.8.1",
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.8.1.exe",
+  "version": "2.8.2",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.8.2.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Сообщения групп и ошибки переведены на английский и немецкий. Перед установкой обновление проверяется. Неотправленное сообщение в чате остаётся в поле.",
-  "sha256": "48ea13cafa40eecc3798a5c20d91e8c3fb746ab192b3dd8b74e1afdab4951230"
+  "notes": "Поиск игроков открывается прямо в окне друзей. Программа закрывается, если её удалили, пока она работала.",
+  "sha256": "a220b5c00686c63aa4a89fa9be5c6090b6dc6e9bd9cb703d89d8322a351e4dd4"
 }
