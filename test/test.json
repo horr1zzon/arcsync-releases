@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 12,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b12.exe",
-  "sha256": "3f3b734556b6fced89719cec18b74fbd27a78e2cff214d63bdb97fc38f1f85e4",
-  "notes": "Сборка 12: точнее читается код лобби (g/q, 8/9, b/h, t/l)"
+  "build": 13,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b13.exe",
+  "sha256": "635852a4d20db58af458789522c0f2874a812fd9d49488b78983613054ee55fd",
+  "notes": "Сборка 13: смена экрана таймер/отсчёт в группе, снимки полос ХП и брони на сервер"
 }
