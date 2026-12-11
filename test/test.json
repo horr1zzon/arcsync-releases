@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 4,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b4.exe",
-  "sha256": "c6a442dff86cf1699e9100ca4f38831fe76e99a711d5a0d246333fc46a3263a0",
-  "notes": "Сборка 4: новые цвета окна настроек"
+  "build": 5,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b5.exe",
+  "sha256": "b39e4dd5ff3abfd8ec59e9e7cf0ed6fb9f427a21af8cd529a09d2679e8088a8b",
+  "notes": "Сборка 5: новый дизайн во всех окнах, крестик очистки в полях, анимация групп"
 }
