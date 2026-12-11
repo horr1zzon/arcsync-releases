@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b1.exe",
-  "sha256": "419d95eb9a55d3e28d2739a5e15051c9417ec66dfc52a241cd427915e006c573",
-  "notes": "Тест: уведомления справа снизу, «Не беспокоить», звуки, новое окно настроек"
+  "build": 2,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b2.exe",
+  "sha256": "ac48f4f9e22edbe454b6bf422c309c60e3ceecd83312b78d033c74e437f198fb",
+  "notes": "Сборка 2: «Послушать» в звуках, подпись тестовой версии, обратная связь в новом стиле"
 }
