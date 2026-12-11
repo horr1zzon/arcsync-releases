@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 9,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b9.exe",
-  "sha256": "692a0332dcd3f017595c4cc9386f3157f2101cc1d74ee7282165da1339313888",
-  "notes": "Сборка 9: код лобби на снегу и светлом фоне, рейд по последним 5 символам, профиль Бенто, установщик на двух языках, окна не поверх всех"
+  "build": 10,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b10.exe",
+  "sha256": "94eb079e13faa5c35c5e70f5d3859500280148776bcac3c131275b6b170a68f5",
+  "notes": "Сборка 10: галочки доставки и прочтения в личном чате, курсор ввода над полем"
 }
