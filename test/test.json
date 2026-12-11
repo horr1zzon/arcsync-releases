@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 6,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b6.exe",
-  "sha256": "33a6c90e9d2a418539001ff0fa348e44549a08233c77d0dd8e485023e9a91e01",
-  "notes": "Сборка 6: убрана обводка открытой группы в Управлении"
+  "build": 7,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b7.exe",
+  "sha256": "9e8a5d378a059ce37e4640d22a98d806612ece4cd8b76c0409a8856dc94f3df0",
+  "notes": "Сборка 7: подсказка поверх полей ввода, подсветка бинда только на капсуле"
 }
