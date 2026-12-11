@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 5,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b5.exe",
-  "sha256": "b39e4dd5ff3abfd8ec59e9e7cf0ed6fb9f427a21af8cd529a09d2679e8088a8b",
-  "notes": "Сборка 5: новый дизайн во всех окнах, крестик очистки в полях, анимация групп"
+  "build": 6,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b6.exe",
+  "sha256": "33a6c90e9d2a418539001ff0fa348e44549a08233c77d0dd8e485023e9a91e01",
+  "notes": "Сборка 6: убрана обводка открытой группы в Управлении"
 }
