@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 3,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b3.exe",
-  "sha256": "1495cc370b08abca369d14bdd1eb4d6acebbd7a0594ab0f84a342838152f3d42",
-  "notes": "Сборка 3: своё число у ползунков в настройках"
+  "build": 4,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b4.exe",
+  "sha256": "c6a442dff86cf1699e9100ca4f38831fe76e99a711d5a0d246333fc46a3263a0",
+  "notes": "Сборка 4: новые цвета окна настроек"
 }
