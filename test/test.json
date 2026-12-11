@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 11,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b11.exe",
-  "sha256": "3f015066a25cce02402093cb8193f8a97b3d4335ae7269f670a59b3cbf8199ee",
-  "notes": "Сборка 11: снимки кода лобби на сервер (проверка распознавания)"
+  "build": 12,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b12.exe",
+  "sha256": "3f3b734556b6fced89719cec18b74fbd27a78e2cff214d63bdb97fc38f1f85e4",
+  "notes": "Сборка 12: точнее читается код лобби (g/q, 8/9, b/h, t/l)"
 }
