@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 7,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b7.exe",
-  "sha256": "9e8a5d378a059ce37e4640d22a98d806612ece4cd8b76c0409a8856dc94f3df0",
-  "notes": "Сборка 7: подсказка поверх полей ввода, подсветка бинда только на капсуле"
+  "build": 8,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b8.exe",
+  "sha256": "776cc9dfaf9b63159c752481864fd41bf2336f6e13cd88c1fd090023b74884de",
+  "notes": "Сборка 8: наведение и нажатие на бинд только по капсуле"
 }
