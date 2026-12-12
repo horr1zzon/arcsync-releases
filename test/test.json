@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 21,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b21.exe",
-  "sha256": "4c221b0c39d4bfe53bd9dc014e31b573e3b71255fc7dc879fc912782801de924",
-  "notes": "Сборка 21: льдинки на оверлеях, снег с кнопок без лагов"
+  "build": 22,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b22.exe",
+  "sha256": "bb5f4da7fd0b5097c59cd0adc37f1f2134575642e39b4d7abd00b1e31cb0780e",
+  "notes": "Сборка 22: тема на оверлеях, два переключателя новогоднего оформления, «Применить» без лишней работы"
 }
