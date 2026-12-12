@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 23,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b23.exe",
-  "sha256": "6d33c48542e923b09faf08c597344578b572bb48106f06c15baa4505be54c954",
-  "notes": "Сборка 23: снимки карт, снег окон отдельным слоем, переключатели оверлеев"
+  "build": 24,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b24.exe",
+  "sha256": "a388c5ebe50f6bb7f85438442afb2b5e1d471ca7bfd283a305726b7884a04bee",
+  "notes": "Сборка 24: переключатели сбора скринов, снег и тема на оверлее друзей"
 }
