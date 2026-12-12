@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 29,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b29.exe",
-  "sha256": "84bdefb8f4b607ce64b83eecd7f5d0bbd1f3419834265392da9cf3a3e19d0e2c",
-  "notes": "Сборка 29: правка профиля по кнопке Применить"
+  "build": 30,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b30.exe",
+  "sha256": "680a8f266e3d3337e877e40d4656041209a0d65d0f5d8cd8969bdb7ca132bd2b",
+  "notes": "Сборка 30: правка профиля по Применить, синий статус в сети"
 }
