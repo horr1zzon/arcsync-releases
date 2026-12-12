@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 39,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b39.exe",
-  "sha256": "4d9a28ce9a963a9e56902f43473b4756f648179da9115e436dad90dc8efcde7d",
-  "notes": "Мини-профиль открывается быстрее"
+  "build": 40,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b40.exe",
+  "sha256": "7eff3bdc8321fc2482bd0daddafb2cdf17e679c9a68d0c05857549a60450753a",
+  "notes": "Снег не закрывает «Войти в группу по коду»"
 }
