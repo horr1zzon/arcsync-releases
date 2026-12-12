@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 19,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b19.exe",
-  "sha256": "3b846f17679ba53e61d24e710ccae32c4fb5551d4e255bdd360856d24b01257e",
-  "notes": "Сборка 19: палитра окон, 16 тем, новогоднее оформление с переключателем, снег с кнопок"
+  "build": 20,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b20.exe",
+  "sha256": "17285b3f33d953c5a4d902edc91a9056a827c21dc96b8f656a61b9015a9f9e77",
+  "notes": "Сборка 20: снег на оверлеях таймера, отсчёта и друзей при новогоднем оформлении"
 }
