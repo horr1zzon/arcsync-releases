@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 16,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b16.exe",
-  "sha256": "581169890eb8c442f40c14416cb9661e8c8ba592fb9ece6b484cb3353bc77727",
-  "notes": "Сборка 16: баннеры профиля, уведомления о наградах, звук «Новая награда»"
+  "build": 17,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b17.exe",
+  "sha256": "489cec0f13c822cebd7d8228f0b0d537ce0db3055e1b9e0e1515973041b72a49",
+  "notes": "Сборка 17: развёрнутый профиль при перетаскивании, мини-профиль с баннером, выбор значка у ника"
 }
