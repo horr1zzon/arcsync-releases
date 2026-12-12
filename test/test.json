@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 26,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b26.exe",
-  "sha256": "d826d2f3d1f5ff575cd317b7aa90fd027406ad2a1a23fbd2370203c9ee455a2c",
-  "notes": "Сборка 26: значки Cadenta Studio и Создатель контента"
+  "build": 27,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b27.exe",
+  "sha256": "9bc09755902277deec439a6a72e9ce70dc12b218155370d4690abfb79626f3af",
+  "notes": "Сборка 27: внешний вид листается, разделы редактора, блок новогоднего оформления"
 }
