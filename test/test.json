@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 33,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b33.exe",
-  "sha256": "42b92c048466d01fb144f6c8221481c21e0ec69f0592bcb9350b11fa94896c95",
-  "notes": "Сборка 33: значки у ника крупнее, тень в профиле"
+  "build": 34,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b34.exe",
+  "sha256": "afb2f1201753b8631822fca316db5c1332488d1bf40d8e3d248d5634036e0fc8",
+  "notes": "Сборка 34: значок Крылатая призма Lockstep"
 }
