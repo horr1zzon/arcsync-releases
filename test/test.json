@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 18,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b18.exe",
-  "sha256": "1108030f13efd334c27fe47e540c579c1a83e1640523185c28ca31f0846ca93e",
-  "notes": "Сборка 18: профиль разворачивается, если дотащить его до верхнего края экрана"
+  "build": 19,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b19.exe",
+  "sha256": "3b846f17679ba53e61d24e710ccae32c4fb5551d4e255bdd360856d24b01257e",
+  "notes": "Сборка 19: палитра окон, 16 тем, новогоднее оформление с переключателем, снег с кнопок"
 }
