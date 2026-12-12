@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 17,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b17.exe",
-  "sha256": "489cec0f13c822cebd7d8228f0b0d537ce0db3055e1b9e0e1515973041b72a49",
-  "notes": "Сборка 17: развёрнутый профиль при перетаскивании, мини-профиль с баннером, выбор значка у ника"
+  "build": 18,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b18.exe",
+  "sha256": "1108030f13efd334c27fe47e540c579c1a83e1640523185c28ca31f0846ca93e",
+  "notes": "Сборка 18: профиль разворачивается, если дотащить его до верхнего края экрана"
 }
