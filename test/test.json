@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 27,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b27.exe",
-  "sha256": "9bc09755902277deec439a6a72e9ce70dc12b218155370d4690abfb79626f3af",
-  "notes": "Сборка 27: внешний вид листается, разделы редактора, блок новогоднего оформления"
+  "build": 28,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b28.exe",
+  "sha256": "62ecc0f74ac47c766daecdb3412e538684561f1ab149600360977611b620d766",
+  "notes": "Сборка 28: анимации окон, Мои стили без мигания"
 }
