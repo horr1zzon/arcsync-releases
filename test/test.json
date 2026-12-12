@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 37,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b37.exe",
-  "sha256": "57fc49c49cfb06d09fcec9ca5ac4ce2c0825e8c7401b34ed2d0fc0e0c0559b0a",
-  "notes": "Тень значков у ника мягче"
+  "build": 38,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b38.exe",
+  "sha256": "e71985e9c898ae383d00a896c77b70f30e3931ef7a8c6e1905046cd9a163ea5d",
+  "notes": "Мини-профиль в узком окне друзей"
 }
