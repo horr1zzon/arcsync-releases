@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 35,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b35.exe",
-  "sha256": "caeb851e87bbf8630564af1052954a28f2d7645116479e02e6eea32d34028b62",
-  "notes": "Обучение в настройках обновлено под новые разделы"
+  "build": 36,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b36.exe",
+  "sha256": "2c505ffadd0877dade646ac14fef79d13242ce3f3ae7c6ea7bea25b19b162c7d",
+  "notes": "Новые значки, свернуть профиль, кнопка баннера, полная версия"
 }
