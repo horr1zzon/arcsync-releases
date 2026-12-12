@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 20,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b20.exe",
-  "sha256": "17285b3f33d953c5a4d902edc91a9056a827c21dc96b8f656a61b9015a9f9e77",
-  "notes": "Сборка 20: снег на оверлеях таймера, отсчёта и друзей при новогоднем оформлении"
+  "build": 21,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b21.exe",
+  "sha256": "4c221b0c39d4bfe53bd9dc014e31b573e3b71255fc7dc879fc912782801de924",
+  "notes": "Сборка 21: льдинки на оверлеях, снег с кнопок без лагов"
 }
