@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 25,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b25.exe",
-  "sha256": "97a824da3e5a8fe03722d9773346d59b99c0bbcfcdbce803a340f4ca6c03cfa4",
-  "notes": "Сборка 25: два значка у ника, правка профиля, значок «Разработчик», снег при перемещении оверлеев"
+  "build": 26,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b26.exe",
+  "sha256": "d826d2f3d1f5ff575cd317b7aa90fd027406ad2a1a23fbd2370203c9ee455a2c",
+  "notes": "Сборка 26: значки Cadenta Studio и Создатель контента"
 }
