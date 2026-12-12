@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 14,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b14.exe",
-  "sha256": "3dafa793d50ca07792c4420b2b5dfeb359f54dbf3ba06427fb8edec740d506ce",
-  "notes": "Сборка 14: рейд после перезапуска, ХП при 4:3, отсчёт в компактном виде, место друзей без таймера"
+  "build": 15,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b15.exe",
+  "sha256": "8b6fb28ec7b8d426e95fc242e72d41b135d7f6e9b13af7328324b024607770ad",
+  "notes": "Сборка 15: экран до группы, скрытый таймер после перезапуска, меньше запросов, выход лидера"
 }
